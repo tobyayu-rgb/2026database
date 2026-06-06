@@ -9,6 +9,7 @@ Classroom tool workspace connected to Firebase Cloud Firestore.
 - Firebase config: `firebase.json`
 - Firebase alias config: `.firebaserc`
 - Firebase MCP: configured in Codex and verified
+- GitHub repo: https://github.com/tobyayu-rgb/2026database
 
 ## Firestore Rules
 

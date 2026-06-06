@@ -8,7 +8,7 @@
 - 工作區：G:\我的雲端硬碟\2026database
 - Firebase 專案：teachingstudy-51f4e
 - Git 分支：main
-- GitHub repo：待建立後補上
+- GitHub repo：https://github.com/tobyayu-rgb/2026database
 
 ## 已完成
 

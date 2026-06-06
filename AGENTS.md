@@ -15,7 +15,7 @@ Default branch: main
 - Firebase config file: firebase.json
 - Firebase project alias file: .firebaserc
 - Obsidian vault: not configured yet
-- GitHub repo: not configured yet
+- GitHub repo: https://github.com/tobyayu-rgb/2026database
 
 ## Startup Workflow
 
